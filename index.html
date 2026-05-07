@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <script src="render.js"></script><!-- defines canvas, ctx, draw() -->
+  <script src="input.js"></script><!-- attaches keyboard + touch listeners -->
+  <script src="game.js"></script> <!-- state, loop, boot -->
+
+</body>
+</html>
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #ff4400;
+    box-shadow: 0 0 15px rgba(255, 68, 0, 0.4);
+    width: 300px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #222;// Defina aqui suas credenciais
+const USUARIO_CORRETO = "admin";
+const SENHA_CORRETA = "123";
+
+function logar() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+    let errorMsg = document.getElementById("error-msg");
+
+    if (user === USUARIO_CORRETO && pass === SENHA_CORRETA) {
+        // Esconde o login e mostra o painel
+        document.getElementById("login-box").style.display = "none";
+        document.getElementById("main-panel").style.display = "block";
+    } else {
+        errorMsg.style.display = "block";
+        setTimeout(() => { errorMsg.style.display = "none"; }, 3000);
+    }
+}
+
+function logout() {
+    location.reload(); // Recarrega a página para voltar ao login
+}
+
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+}
+
+.btn-main {
+    background: #ff4400;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-main:hover { background: #cc3700; }
+
+.btn-opt {
+    background: #333;
+    color: #ff4400;
+    border: 1px solid #ff4400;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-exit {
+    background: transparent;
+    color: #666;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+    margin-top: 10px;
+}
+
+.badge {
+    background: #00ff00;
+    color: black;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+// Defina aqui suas credenciais
+const USUARIO_CORRETO = "henrique";
+const SENHA_CORRETA = "fabiano17";
+
+function logar() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+    let errorMsg = document.getElementById("error-msg");
+
+    if (user === USUARIO_CORRETO && pass === SENHA_CORRETA) {
+        // Esconde o login e mostra o painel
+        document.getElementById("login-box").style.display = "none";
+        document.getElementById("main-panel").style.display = "block";
+    } else {
+        errorMsg.style.display = "block";
+        setTimeout(() => { errorMsg.style.display = "none"; }, 3000);
+    }
+}
+
+function logout() {
+    location.reload(); // Recarrega a página para voltar ao login
+}
